@@ -1,4 +1,4 @@
-package com.example.taskora_provider
+package com.coddiv.taskora_provider
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -89,11 +89,11 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.example" "\0"
+            VALUE "CompanyName", "com.com.coddiv.taskora_provider" "\0"
             VALUE "FileDescription", "taskora_provider" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "taskora_provider" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2025 com.com.coddiv.taskora_provider. All rights reserved." "\0"
             VALUE "OriginalFilename", "taskora_provider.exe" "\0"
             VALUE "ProductName", "taskora_provider" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
