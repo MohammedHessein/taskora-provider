@@ -149,6 +149,7 @@ dependencies:
   dropdown_button2: ^2.3.9
   google_maps_flutter: ^2.13.1
   dotted_line: ^3.2.3
+  flutter_rating_bar: ^4.0.1
 
 dev_dependencies:
   # Core Flutter Dependencies

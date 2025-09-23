@@ -138,6 +138,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("التجربة العامة للتطبيق"),
         "app_name": MessageLookupByLibrary.simpleMessage("تاسكورا - رغوة"),
         "appliances": MessageLookupByLibrary.simpleMessage("أجهزة منزلية"),
+        "approve": MessageLookupByLibrary.simpleMessage("موافقة"),
         "approved_price": MessageLookupByLibrary.simpleMessage(
             "تمت الموافقة على السعر من جهة العميل"),
         "areYouSureYouWantToCloseTheApp": MessageLookupByLibrary.simpleMessage(
@@ -405,6 +406,7 @@ class MessageLookup extends MessageLookupByLibrary {
         "failed_to_select_location":
             MessageLookupByLibrary.simpleMessage("فشل تحديد الموقع"),
         "faq": MessageLookupByLibrary.simpleMessage("الاسئلة الشائعة"),
+        "fault_location": MessageLookupByLibrary.simpleMessage("مكان العطل"),
         "featured_ad": MessageLookupByLibrary.simpleMessage("اعلان مميز"),
         "featured_ad_date": MessageLookupByLibrary.simpleMessage("20-7-2025"),
         "featured_ad_description": MessageLookupByLibrary.simpleMessage(
@@ -699,6 +701,7 @@ class MessageLookup extends MessageLookupByLibrary {
             "أضف حقيبة ريكلين الذكية إلى طلبك، واستمتع بتسليم بدون تلامس، واحصل على خدمة غسيل ملابس مريحة للغاية بدون متاعب، وبدون تلامس مع شخص التسليم وبدون الحاجة إلى التواجد في شقتك في وقت الاستلام والتسليم."),
         "rectangular": MessageLookupByLibrary.simpleMessage("مستطيل"),
         "redeemPoints": MessageLookupByLibrary.simpleMessage("استخدام النقاط"),
+        "refuse": MessageLookupByLibrary.simpleMessage("رفض"),
         "register_with_application":
             MessageLookupByLibrary.simpleMessage("سجل بالتطبيق"),
         "rememberMe": MessageLookupByLibrary.simpleMessage("تذكرني"),
@@ -729,6 +732,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("المزادات المجوله"),
         "safety": MessageLookupByLibrary.simpleMessage("أمن وسلامة"),
         "satellite": MessageLookupByLibrary.simpleMessage("ستاليت"),
+        "schedule": MessageLookupByLibrary.simpleMessage("جدوله"),
         "schedule_order": MessageLookupByLibrary.simpleMessage("جدولة الطلب"),
         "search": MessageLookupByLibrary.simpleMessage("بحث..."),
         "search_location": MessageLookupByLibrary.simpleMessage("بحث"),
@@ -971,6 +975,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "youHavePoints": m16,
         "youHaveReceivedYourOrder":
             MessageLookupByLibrary.simpleMessage("تم استلام طلبك"),
+        "you_have_current_order_with":
+            MessageLookupByLibrary.simpleMessage(" لديك طلب جاري مع"),
         "yourLaundryHasBeenStarted": MessageLookupByLibrary.simpleMessage(
             "تم بدأ الغسيل يرجى دفع الفاتورة الان لتجهيز طلبك للتوصيل"),
         "yourLocation": MessageLookupByLibrary.simpleMessage("موقعك"),

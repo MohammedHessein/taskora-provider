@@ -685,5 +685,10 @@
   "account_number": "رقم الحساب",
   "amount": "المبلغ",
   "sent": "تم الارسال",
-  "do_you_want_send": "هل تريد ارسال النقود الى"
+  "do_you_want_send": "هل تريد ارسال النقود الى",
+  "fault_location": "مكان العطل",
+  "approve": "موافقة",
+  "refuse" : "رفض",
+  "schedule": "جدوله",
+  "you_have_current_order_with": " لديك طلب جاري مع"
 }

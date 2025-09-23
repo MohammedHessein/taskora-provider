@@ -4,6 +4,10 @@ import 'package:taskora_provider/core/router/routes.dart';
 import 'package:taskora_provider/features/auth/login/presentation/pages/login_view.dart';
 import 'package:taskora_provider/features/auth/register/presentation/pages/register_view.dart';
 import 'package:taskora_provider/features/auth/verify_account/presentation/pages/verify_account_view.dart';
+import 'package:taskora_provider/features/main/settings/presentation/views/about_app_view.dart';
+import 'package:taskora_provider/features/main/settings/presentation/views/privacy_policy_view.dart';
+import 'package:taskora_provider/features/main/settings/presentation/views/technical_support_view.dart';
+import 'package:taskora_provider/features/nav_bar/nav_bar.dart';
 import 'package:taskora_provider/main_view.dart';
 import 'package:universal_platform/universal_platform.dart';
 
@@ -19,46 +23,14 @@ class AppRouters {
         return _buildRoute(const RegisterView(), isIOS, settings);
       case Routes.verifyAccount:
         return _buildRoute(const VerifyAccountView(), isIOS, settings);
-      // case Routes.navBar:
-      //   return _buildRoute(const NavBar(), isIOS, settings);
-      // case Routes.services:
-      //   return _buildRoute(const ServicesPage(), isIOS, settings);
-      // case Routes.cart:
-      //   return _buildRoute(const CartView(), isIOS, settings);
-      // case Routes.aboutApp:
-      //   return _buildRoute(const AboutAppView(), isIOS, settings);
-      // case Routes.privacyPolicy:
-      //   return _buildRoute(const PrivacyPolicyView(), isIOS, settings);
-      // case Routes.technicalSupport:
-      //   return _buildRoute(const TechnicalSupportView(), isIOS, settings);
-      // case Routes.details:
-      //   return _buildRoute(const DetailsView(), isIOS, settings);
-      // case Routes.gifts:
-      //   return _buildRoute(const GiftsView(), isIOS, settings);
-      // case Routes.sendGift:
-      //   return _buildRoute(const SendGiftView(), isIOS, settings);
-      // case Routes.firstStepBooking:
-      //   return _buildRoute(const FirstStepBookingView(), isIOS, settings);
-      // case Routes.secondStepBooking:
-      //   return _buildRoute(const SecondStepBookingView(), isIOS, settings);
-      // case Routes.thirdStepBooking:
-      //   return _buildRoute(const ThirdStepBookingView(), isIOS, settings);
-      // case Routes.packages:
-      //   return _buildRoute(const PackagesView(), isIOS, settings);
-      // case Routes.addListing:
-      //   return _buildRoute(const AddListingView(), isIOS, settings);
-      // case Routes.addAdDetails:
-      //   return _buildRoute(const AddAdDetailsView(), isIOS, settings);
-      // case Routes.addAuctionDetails:
-      //   return _buildRoute(const AddAuctionsDetailsView(), isIOS, settings);
-      // case Routes.adDetails:
-      //   return _buildRoute(const AdDetailsView(), isIOS, settings);
-      // case Routes.ads:
-      //   return _buildRoute(const AdsView(), isIOS, settings);
-      // case Routes.auctions:
-      //   return _buildRoute(const AuctionsView(), isIOS, settings);
-      // case Routes.auctionDetails:
-      //   return _buildRoute(const AuctionDetailsView(), isIOS, settings);
+      case Routes.navBar:
+        return _buildRoute(const NavBar(), isIOS, settings);
+      case Routes.aboutApp:
+        return _buildRoute(const AboutAppView(), isIOS, settings);
+      case Routes.privacyPolicy:
+        return _buildRoute(const PrivacyPolicyView(), isIOS, settings);
+      case Routes.technicalSupport:
+        return _buildRoute(const TechnicalSupportView(), isIOS, settings);
 
       default:
         return null;

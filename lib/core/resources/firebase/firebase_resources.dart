@@ -34,7 +34,7 @@ class FirebaseResources {
           _firebaseMessagingBackgroundHandler,
         );
       } catch (e) {
-        logE("Error setting background message handler: $e");
+        logE("Error settings background message handler: $e");
         // Continue without background handler if it fails
       }
 
@@ -77,7 +77,7 @@ class FirebaseResources {
           _firebaseMessagingBackgroundHandler,
         );
       } catch (e) {
-        logE("Error setting background message handler: $e");
+        logE("Error settings background message handler: $e");
       }
 
       FirebaseMessaging.onMessageOpenedApp.listen((

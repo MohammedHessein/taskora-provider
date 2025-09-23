@@ -685,5 +685,10 @@
   "account_number": "Account Number",
   "amount": "Amount",
   "sent": "Sent",
-  "do_you_want_send": "Do you want to send money to"
+  "do_you_want_send": "Do you want to send money to",
+  "fault_location": "Fault Location",
+  "approve": "approve",
+  "refuse" : "refuse",
+  "schedule": "schedule",
+  "you_have_current_order_with": "you have current order with"
 }

@@ -15,17 +15,7 @@ class Routes {
   static const String privacyPolicy = '/privacyPolicyView';
   static const String technicalSupport = '/technicalSupportView';
   static const String details = '/detailsView';
-  static const String gifts = '/giftsView';
-  static const String sendGift = '/sendGiftView';
   static const String firstStepBooking = '/bookingView';
   static const String secondStepBooking = '/secondStepBookingView';
   static const String thirdStepBooking = '/thirdStepBookingView';
-  static const String packages = '/packagesView';
-  static const String addListing = '/addListingPageView';
-  static const String addAdDetails = '/addAdDetailsView';
-  static const String addAuctionDetails = '/addAuctionDetailsView';
-  static const String adDetails = '/adDetailsView';
-  static const String ads = '/adsView';
-  static const String auctions = '/auctionsView';
-  static const String auctionDetails = '/auctionDetailsView';
 }

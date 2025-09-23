@@ -6286,6 +6286,56 @@ class S {
       args: [],
     );
   }
+
+  /// `Fault Location`
+  String get fault_location {
+    return Intl.message(
+      'Fault Location',
+      name: 'fault_location',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `approve`
+  String get approve {
+    return Intl.message(
+      'approve',
+      name: 'approve',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `refuse`
+  String get refuse {
+    return Intl.message(
+      'refuse',
+      name: 'refuse',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `schedule`
+  String get schedule {
+    return Intl.message(
+      'schedule',
+      name: 'schedule',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `you have current order with`
+  String get you_have_current_order_with {
+    return Intl.message(
+      'you have current order with',
+      name: 'you_have_current_order_with',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

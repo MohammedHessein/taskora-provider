@@ -14,6 +14,15 @@ sealed class AppTheme {
         color: AppColors.secondaryBlack,
       ),
     ),
+    bottomNavigationBarTheme: BottomNavigationBarThemeData(
+      backgroundColor: AppColors.secondaryWhite,
+      elevation: 0,
+      type: BottomNavigationBarType.fixed,
+      showUnselectedLabels: true,
+      showSelectedLabels: true,
+      selectedItemColor: AppColors.primaryBlue,
+      unselectedItemColor: AppColors.secondaryBlack.shade300,
+    ),
     brightness: Brightness.light,
     fontFamily: UiConstants.mainFontFamily,
     scaffoldBackgroundColor: AppColors.secondaryWhite,
@@ -172,6 +181,14 @@ sealed class AppTheme {
     floatingActionButtonTheme: const FloatingActionButtonThemeData(
       backgroundColor: AppColors.primaryBlue,
       foregroundColor: AppColors.secondaryWhite,
+    ),
+    dialogTheme: DialogThemeData(
+      elevation: 0,
+      backgroundColor: AppColors.white,
+      insetPadding: EdgeInsets.all(12.r),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16.r),
+      ),
     ),
   );
 

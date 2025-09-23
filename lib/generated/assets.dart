@@ -40,6 +40,7 @@ class Assets {
   static const String imagesStoreItem2 = 'assets/images/store_item_2.png';
   static const String imagesTechnician = 'assets/images/technician.png';
   static const String imagesTilling = 'assets/images/tilling.png';
+  static const String imagesUser = 'assets/images/user.png';
   static const String svgsActiveHeart = 'assets/svgs/active_heart.svg';
   static const String svgsActiveHome = 'assets/svgs/active_home.svg';
   static const String svgsActiveOffers = 'assets/svgs/active_offers.svg';
@@ -47,6 +48,7 @@ class Assets {
   static const String svgsActiveSettings = 'assets/svgs/active_settings.svg';
   static const String svgsActiveStar = 'assets/svgs/active_star.svg';
   static const String svgsActiveStore = 'assets/svgs/active_store.svg';
+  static const String svgsActiveWallet = 'assets/svgs/active_wallet.svg';
   static const String svgsAlert = 'assets/svgs/alert.svg';
   static const String svgsApplePay = 'assets/svgs/apple_pay.svg';
   static const String svgsArrowDown = 'assets/svgs/arrow_down.svg';
@@ -70,6 +72,7 @@ class Assets {
       'assets/svgs/inactive_settings.svg';
   static const String svgsInactiveStar = 'assets/svgs/inactive_star.svg';
   static const String svgsInactiveStore = 'assets/svgs/inactive_store.svg';
+  static const String svgsInactiveWallet = 'assets/svgs/inactive_wallet.svg';
   static const String svgsLaundry = 'assets/svgs/laundry.svg';
   static const String svgsLocation = 'assets/svgs/location.svg';
   static const String svgsLogo = 'assets/svgs/logo.svg';

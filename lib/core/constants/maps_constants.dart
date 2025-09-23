@@ -1,5 +1,5 @@
 abstract class MapsConstants {
   static const String mapsAndroidApiKey =
-      'AIzaSyBFdSHrRHq5pPRzO6fWJq0AoGEAFKsoMqg';
-  static const String mapsIosApiKey = 'AIzaSyDO0hVXqpcRD3Uy90a4h-YLHAwfMEdI5Fg';
+      'AIzaSyC1KqONX7oy-OjCmrkf6ncdJkyxUD-zSYs';
+  static const String mapsIosApiKey = 'AIzaSyD_peaKgWu8l3OekDTZDI_W1ao58s3fZr4';
 }

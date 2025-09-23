@@ -145,6 +145,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Overall App Experience"),
         "app_name": MessageLookupByLibrary.simpleMessage("Taskora - Ragwa"),
         "appliances": MessageLookupByLibrary.simpleMessage("Home Appliances"),
+        "approve": MessageLookupByLibrary.simpleMessage("approve"),
         "approved_price":
             MessageLookupByLibrary.simpleMessage("Price Approved by Customer"),
         "areYouSureYouWantToCloseTheApp": MessageLookupByLibrary.simpleMessage(
@@ -425,6 +426,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "failed_to_select_location":
             MessageLookupByLibrary.simpleMessage("Failed to select location"),
         "faq": MessageLookupByLibrary.simpleMessage("FAQ"),
+        "fault_location":
+            MessageLookupByLibrary.simpleMessage("Fault Location"),
         "featured_ad":
             MessageLookupByLibrary.simpleMessage("Featured Advertisement"),
         "featured_ad_date": MessageLookupByLibrary.simpleMessage("20-7-2025"),
@@ -730,6 +733,7 @@ class MessageLookup extends MessageLookupByLibrary {
             "Add the Recklin Smart Bag to your order, enjoy contactless delivery, get a very convenient laundry service with no hassle, no contact with the delivery person and no need to be in your apartment at the time of pickup and delivery."),
         "rectangular": MessageLookupByLibrary.simpleMessage("Rectangular"),
         "redeemPoints": MessageLookupByLibrary.simpleMessage("Redeem points"),
+        "refuse": MessageLookupByLibrary.simpleMessage("refuse"),
         "register_with_application":
             MessageLookupByLibrary.simpleMessage("Register with application"),
         "rememberMe": MessageLookupByLibrary.simpleMessage("Remember Me"),
@@ -761,6 +765,7 @@ class MessageLookup extends MessageLookupByLibrary {
             MessageLookupByLibrary.simpleMessage("Roaming Auctions"),
         "safety": MessageLookupByLibrary.simpleMessage("Safety & Security"),
         "satellite": MessageLookupByLibrary.simpleMessage("Satellite"),
+        "schedule": MessageLookupByLibrary.simpleMessage("schedule"),
         "schedule_order":
             MessageLookupByLibrary.simpleMessage("Schedule Order"),
         "search": MessageLookupByLibrary.simpleMessage("Search..."),
@@ -1021,6 +1026,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "youHavePoints": m16,
         "youHaveReceivedYourOrder": MessageLookupByLibrary.simpleMessage(
             "You have received your order"),
+        "you_have_current_order_with":
+            MessageLookupByLibrary.simpleMessage("you have current order with"),
         "yourLaundryHasBeenStarted": MessageLookupByLibrary.simpleMessage(
             "Your laundry has been started, please pay your bill now to prepare your order for delivery"),
         "yourLocation": MessageLookupByLibrary.simpleMessage("Your location"),
