@@ -6336,6 +6336,86 @@ class S {
       args: [],
     );
   }
+
+  /// `To`
+  String get to {
+    return Intl.message(
+      'To',
+      name: 'to',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Waiting for Order Confirmation`
+  String get waiting_for_order_confirmation {
+    return Intl.message(
+      'Waiting for Order Confirmation',
+      name: 'waiting_for_order_confirmation',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Order Confirmed`
+  String get order_confirmed {
+    return Intl.message(
+      'Order Confirmed',
+      name: 'order_confirmed',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Technician is on the way`
+  String get technician_is_on_the_way {
+    return Intl.message(
+      'Technician is on the way',
+      name: 'technician_is_on_the_way',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The technician is checking now.`
+  String get the_technician_is_checking_now {
+    return Intl.message(
+      'The technician is checking now.',
+      name: 'the_technician_is_checking_now',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Waiting for Service Pricing`
+  String get waiting_for_service_pricing {
+    return Intl.message(
+      'Waiting for Service Pricing',
+      name: 'waiting_for_service_pricing',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The price has been approved by the client.`
+  String get price_approved {
+    return Intl.message(
+      'The price has been approved by the client.',
+      name: 'price_approved',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `On the way to service location`
+  String get on_the_way_to_service_location {
+    return Intl.message(
+      'On the way to service location',
+      name: 'on_the_way_to_service_location',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

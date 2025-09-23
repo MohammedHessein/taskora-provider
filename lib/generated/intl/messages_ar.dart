@@ -570,6 +570,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "offers": MessageLookupByLibrary.simpleMessage("عروض"),
         "onPressingContinueYouAgree": MessageLookupByLibrary.simpleMessage(
             "بالضغط على استمرار، انت توافق على"),
+        "on_the_way_to_service_location":
+            MessageLookupByLibrary.simpleMessage("في الطريق الى مكان الخدمة"),
         "onboardingTitle1": MessageLookupByLibrary.simpleMessage(
             "تصفح منتجاتك المفضلة بسهولة وسرعة من هاتفك!"),
         "onboardingTitle2": MessageLookupByLibrary.simpleMessage(
@@ -587,6 +589,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "orderValue": MessageLookupByLibrary.simpleMessage("قيمة الطلب"),
         "order_cancelled":
             MessageLookupByLibrary.simpleMessage("تم الغاء الطلب"),
+        "order_confirmed":
+            MessageLookupByLibrary.simpleMessage("تم تأكيد الطلب"),
         "order_details": MessageLookupByLibrary.simpleMessage("تفاصيل الطلب"),
         "order_number": m6,
         "orders": MessageLookupByLibrary.simpleMessage("الطلبات"),
@@ -665,6 +669,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "priceMenu": MessageLookupByLibrary.simpleMessage("قائمة الأسعار"),
         "price_after_inspection":
             MessageLookupByLibrary.simpleMessage("السعر الخدمة بعد المعاينة"),
+        "price_approved": MessageLookupByLibrary.simpleMessage(
+            "تمت الموافقة على السعر من جهة العميل"),
         "price_quality_ratio":
             MessageLookupByLibrary.simpleMessage("السعر مقابل الجودة"),
         "price_vs_quality":
@@ -853,6 +859,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "الرياض - الملاء - 12845 - طريق صالح الدين"),
         "technical_support_contact":
             MessageLookupByLibrary.simpleMessage("+966 55 768 6624"),
+        "technician_is_on_the_way":
+            MessageLookupByLibrary.simpleMessage("الفني في الطريق اليك"),
         "technician_on_way":
             MessageLookupByLibrary.simpleMessage("الفني في الطريق اليك"),
         "technician_services":
@@ -882,12 +890,15 @@ class MessageLookup extends MessageLookupByLibrary {
                 "المندوب في الطريق لاستلام طلبك"),
         "theTwoPartiesMeetToDeliverTheProduct":
             MessageLookupByLibrary.simpleMessage("يلتقي الطرفان لتسليم المنتج"),
+        "the_technician_is_checking_now":
+            MessageLookupByLibrary.simpleMessage("الفني يقوم بالفحص الان"),
         "third_step": MessageLookupByLibrary.simpleMessage("خطوه 3"),
         "tiling": MessageLookupByLibrary.simpleMessage("تبليط"),
         "timeAgo_day": m11,
         "timeAgo_hour": m12,
         "timeAgo_minute": m13,
         "timeAgo_second": m14,
+        "to": MessageLookupByLibrary.simpleMessage("إلى"),
         "toMyOrder": MessageLookupByLibrary.simpleMessage("للطلب الخاص بي"),
         "total": MessageLookupByLibrary.simpleMessage("مجموع"),
         "totalAfterDiscount":
@@ -940,8 +951,12 @@ class MessageLookup extends MessageLookupByLibrary {
         "very_good": MessageLookupByLibrary.simpleMessage("جيد جدا"),
         "viewYourReceipt": MessageLookupByLibrary.simpleMessage("عرض الإيصال"),
         "view_all": MessageLookupByLibrary.simpleMessage("عرض الكل"),
+        "waiting_for_order_confirmation":
+            MessageLookupByLibrary.simpleMessage("في انتظار تأكيد الطلب"),
         "waiting_for_price": MessageLookupByLibrary.simpleMessage(
             "في انتظار تحديد السعر من الفني"),
+        "waiting_for_service_pricing":
+            MessageLookupByLibrary.simpleMessage("في انتظار تسعير الخدمة"),
         "waiting_for_technician":
             MessageLookupByLibrary.simpleMessage("فى انتظار الفني"),
         "waiting_pricing":

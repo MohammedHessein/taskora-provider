@@ -7,7 +7,9 @@ import 'package:taskora_provider/features/auth/verify_account/presentation/pages
 import 'package:taskora_provider/features/main/settings/presentation/views/about_app_view.dart';
 import 'package:taskora_provider/features/main/settings/presentation/views/privacy_policy_view.dart';
 import 'package:taskora_provider/features/main/settings/presentation/views/technical_support_view.dart';
+import 'package:taskora_provider/features/main/wallet/presentation/views/send_money_view.dart';
 import 'package:taskora_provider/features/nav_bar/nav_bar.dart';
+import 'package:taskora_provider/features/order_details/presentation/views/order_details_view.dart';
 import 'package:taskora_provider/main_view.dart';
 import 'package:universal_platform/universal_platform.dart';
 
@@ -31,6 +33,10 @@ class AppRouters {
         return _buildRoute(const PrivacyPolicyView(), isIOS, settings);
       case Routes.technicalSupport:
         return _buildRoute(const TechnicalSupportView(), isIOS, settings);
+      case Routes.sendMoney:
+        return _buildRoute(const SendMoneyView(), isIOS, settings);
+      case Routes.orderDetails:
+        return _buildRoute(const OrderDetailsView(), isIOS, settings);
 
       default:
         return null;

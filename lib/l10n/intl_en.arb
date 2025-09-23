@@ -690,5 +690,13 @@
   "approve": "approve",
   "refuse" : "refuse",
   "schedule": "schedule",
-  "you_have_current_order_with": "you have current order with"
+  "you_have_current_order_with": "you have current order with",
+  "to": "To",
+  "waiting_for_order_confirmation": "Waiting for Order Confirmation",
+  "order_confirmed": "Order Confirmed",
+  "technician_is_on_the_way": "Technician is on the way",
+  "the_technician_is_checking_now": "The technician is checking now.",
+  "waiting_for_service_pricing": "Waiting for Service Pricing",
+  "price_approved": "The price has been approved by the client.",
+  "on_the_way_to_service_location": "On the way to service location"
 }

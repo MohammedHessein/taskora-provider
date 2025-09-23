@@ -596,6 +596,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "offers": MessageLookupByLibrary.simpleMessage("Offers"),
         "onPressingContinueYouAgree": MessageLookupByLibrary.simpleMessage(
             "on pressing continue, you agree to"),
+        "on_the_way_to_service_location": MessageLookupByLibrary.simpleMessage(
+            "On the way to service location"),
         "onboardingTitle1": MessageLookupByLibrary.simpleMessage(
             "Browse your favorite products easily and quickly from your mobile!"),
         "onboardingTitle2": MessageLookupByLibrary.simpleMessage(
@@ -613,6 +615,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "orderValue": MessageLookupByLibrary.simpleMessage("Order value"),
         "order_cancelled":
             MessageLookupByLibrary.simpleMessage("Order cancelled"),
+        "order_confirmed":
+            MessageLookupByLibrary.simpleMessage("Order Confirmed"),
         "order_details": MessageLookupByLibrary.simpleMessage("Order Details"),
         "order_number": m6,
         "orders": MessageLookupByLibrary.simpleMessage("Orders"),
@@ -695,6 +699,8 @@ class MessageLookup extends MessageLookupByLibrary {
         "priceMenu": MessageLookupByLibrary.simpleMessage("Price Menu"),
         "price_after_inspection":
             MessageLookupByLibrary.simpleMessage("Price after inspection"),
+        "price_approved": MessageLookupByLibrary.simpleMessage(
+            "The price has been approved by the client."),
         "price_quality_ratio":
             MessageLookupByLibrary.simpleMessage("Price-Quality Ratio"),
         "price_vs_quality":
@@ -898,6 +904,8 @@ class MessageLookup extends MessageLookupByLibrary {
             "Riyadh - Al Malaz - 12845 - Salahuddin Road"),
         "technical_support_contact":
             MessageLookupByLibrary.simpleMessage("+966 55 768 6624"),
+        "technician_is_on_the_way":
+            MessageLookupByLibrary.simpleMessage("Technician is on the way"),
         "technician_on_way":
             MessageLookupByLibrary.simpleMessage("Technician on the way"),
         "technician_services":
@@ -930,12 +938,15 @@ class MessageLookup extends MessageLookupByLibrary {
         "theTwoPartiesMeetToDeliverTheProduct":
             MessageLookupByLibrary.simpleMessage(
                 "The two parties meet to deliver the product"),
+        "the_technician_is_checking_now": MessageLookupByLibrary.simpleMessage(
+            "The technician is checking now."),
         "third_step": MessageLookupByLibrary.simpleMessage("Third Step"),
         "tiling": MessageLookupByLibrary.simpleMessage("Tiling"),
         "timeAgo_day": m11,
         "timeAgo_hour": m12,
         "timeAgo_minute": m13,
         "timeAgo_second": m14,
+        "to": MessageLookupByLibrary.simpleMessage("To"),
         "toMyOrder": MessageLookupByLibrary.simpleMessage("To my order"),
         "total": MessageLookupByLibrary.simpleMessage("Total"),
         "totalAfterDiscount":
@@ -990,8 +1001,12 @@ class MessageLookup extends MessageLookupByLibrary {
         "viewYourReceipt":
             MessageLookupByLibrary.simpleMessage("View your receipt"),
         "view_all": MessageLookupByLibrary.simpleMessage("View All"),
+        "waiting_for_order_confirmation": MessageLookupByLibrary.simpleMessage(
+            "Waiting for Order Confirmation"),
         "waiting_for_price": MessageLookupByLibrary.simpleMessage(
             "Waiting for price confirmation"),
+        "waiting_for_service_pricing":
+            MessageLookupByLibrary.simpleMessage("Waiting for Service Pricing"),
         "waiting_for_technician":
             MessageLookupByLibrary.simpleMessage("Waiting for The Technician"),
         "waiting_pricing":

@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:taskora_provider/core/extensions/context_extensions.dart';
 import 'package:taskora_provider/core/helpers/location_provider.dart';
+import 'package:taskora_provider/core/router/routes.dart';
 import 'package:taskora_provider/core/shared/widgets/custom_sliver_app_bar.dart';
 import 'package:taskora_provider/core/shared/widgets/gaps.dart';
 import 'package:taskora_provider/core/theme/app_colors.dart';
@@ -111,7 +112,9 @@ class WalletView extends StatelessWidget {
                     ),
                     hGap30,
                     ElevatedButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        context.pushNamed(Routes.sendMoney);
+                      },
                       child: Text(context.tr.send_money),
                     ),
                     hGap40,
